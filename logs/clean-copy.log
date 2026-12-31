@@ -1,0 +1,33 @@
+case base-level PASS base fee level 256
+case ledgers-in-queue PASS ledgers in queue 20
+case queue-size-min PASS minimum queue size 2000
+case queue-capacity-model PASS 2000 queue over 20 ledgers is 100 per ledger
+case retry-seq-percent PASS retry sequence percent 25
+case min-escalation-multiplier PASS minimum escalation multiplier 500
+case min-txn-in-ledger PASS minimum txn in ledger 5
+case sa-target PASS standalone target 50
+case normal-increase PASS normal consensus increase 20 percent
+case slow-decrease PASS slow consensus decrease 50 percent
+case max-per-account PASS maximum txn per account 10
+case account-cap-boundary PASS account cap admits 10 rejects 11th
+case queue-buffer PASS minimum queue buffer 2
+case retries-allowed PASS retries allowed 10
+case fee-at-expected PASS model fee at expected load is base 256
+case fee-double-load PASS model fee at double load is 512
+case fee-tenfold-load PASS model fee at tenfold load is 2560
+case fee-below-expected-floor PASS model fee floors at base below expected
+case escalation-fee-drops PASS escalated fee drops 500 at multiplier
+case seq-gap-hold PASS sequence gap of 2 held behind 6
+case seq-contiguous PASS contiguous sequences drain in order
+case held-expiry-model PASS model held bound 10 retries over 20 ledgers is 200
+case account-fairness PASS 2000 queue needs 200 accounts at cap 10
+case buffer-headroom PASS queue plus buffer 2002
+case increase-compound PASS model 20 percent increase compounds 100 to 173 in 3 steps
+case decrease-half PASS slow decrease halves 100 to 50
+case retry-quarter PASS 25 percent of 200 is 50
+case min-txn-floor PASS ledger txn floor 5
+case sa-target-ratio PASS SA target is 10x minimum txn
+case queue-drain-ledgers PASS 2000 queued at 100 per ledger drains in 20 ledgers
+cases=30 passed=30 failed=0
+results_sha256=f1867b3e2c17d64f262d2e01878953f948714f7b8e87cbcf80a3b37641c1f30d
+HARNESS OK
